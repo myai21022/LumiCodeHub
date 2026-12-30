@@ -5,6 +5,7 @@ import {
   buildRedeemUrl,
   makeCodeKey,
 } from '../src/config/games';
+import ICON_HASHES from '../src/config/iconHashes.json';
 import {
   extractPremiumAmount,
   isPremiumReward,
@@ -76,7 +77,9 @@ describe('games config and routing', () => {
     expect(GAME_ORDER).toEqual(EXPECTED_GAMES);
     for (const id of EXPECTED_GAMES) {
       expect(GAMES[id].id).toBe(id);
-      expect(GAMES[id].image).toBe(`./assets/images/game-${id}.png`);
+      const hash = (ICON_HASHES as Record<string, string>)[id];
+      expect(hash).toMatch(/^[0-9a-f]{8}$/);
+      expect(GAMES[id].image).toBe(`./assets/images/game-${id}.png?v=${hash}`);
       expect(GAMES[id].portalUrl('en')).toMatch(/^https:\/\//);
       expect(buildRedeemUrl(id, 'TestCode', 'en')).toBe(GAMES[id].portalUrl('en'));
     }

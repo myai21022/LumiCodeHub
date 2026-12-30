@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T16:02:03.572Z",
+  "games": {
+    "wuwa": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6475033368",
+      "trackName": "鳴潮：永明的燼焰",
+      "appVersion": "4.0.1",
+      "artworkKey": "/image/thumb/Purple221/v4/0a/2e/7c/0a2e7c43-24ce-d8b3-ad4c-cb238014a9e4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "8a639fd62ccb869466a24e8d506c658b6bfc576ed841bf41020237e49ced8df7",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "nikke": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "1630883882",
+      "trackName": "勝利女神：妮姬",
+      "appVersion": "154.8(6)",
+      "artworkKey": "/image/thumb/Purple221/v4/29/7d/57/297d57e1-87e0-5215-1231-ee5fecb427ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "789d4f22c9293586d486674463a1c09a13c7bf6dea78ef6e1ba24e74201eb62c",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "ba": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "1571873795",
+      "trackName": "蔚藍檔案",
+      "appVersion": "1.96.482275",
+      "artworkKey": "/image/thumb/Purple211/v4/56/be/b7/56beb7f8-3f84-e4e7-56cc-7fe0302d6dfa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "cfa90f290616517deab5abdda5a3532ee5ddad01f01274a470082a91a9471b4e",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "re1999": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6448025123",
+      "trackName": "重返未來：1999",
+      "appVersion": "4.0.0",
+      "artworkKey": "/image/thumb/Purple221/v4/61/8e/f4/618ef4cb-156b-458f-b195-b5b10f7f17b8/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png",
+      "sha256": "c90452655ad221aede43c63665a250ea936bb5e62b41c8535dd42895444d7b28",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "endfield": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6752642477",
+      "trackName": "明日方舟：終末地",
+      "appVersion": "1.7.2",
+      "artworkKey": "/image/thumb/Purple221/v4/9b/ec/0b/9bec0b72-3d0e-893b-2a13-beec7705436d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "0943f677271879d4237a28b68595b1b0f732ed80f9c25725c28dbf708852475f",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "nikki": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6502623070",
+      "trackName": "無限暖暖",
+      "appVersion": "3.0.1",
+      "artworkKey": "/image/thumb/Purple211/v4/fd/5a/32/fd5a32d6-f38c-8812-6e18-bb0d6866e43d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "df107f04278b005c11264f58e1cc91ee02f853d8bb3f793cf9b3996a97d254ae",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "bd2": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6450099588",
+      "trackName": "棕色塵埃2- 冒汗心跳的RPG",
+      "appVersion": "2.41.13",
+      "artworkKey": "/image/thumb/Purple211/v4/1f/50/dc/1f50dc12-47f3-f3f2-3aa0-13acfcbc0d95/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "df01f844c70686dac15e5a74d89944e7ee9774efb6a373163dc160da15a7803a",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "gfl2": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6499011827",
+      "trackName": "少女前線2：追放",
+      "appVersion": "3.0",
+      "artworkKey": "/image/thumb/Purple211/v4/9b/fc/9d/9bfc9d72-5fef-88fc-68c6-c52b48d1541c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png",
+      "sha256": "f9c2574f495cbbe53d8bb0c8022bf6ae881fc503c1e07fa44b4cfbcc33419317",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "azpr": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6789139052",
+      "trackName": "藍色星原：旅謠",
+      "appVersion": "1.0.1",
+      "artworkKey": "/image/thumb/Purple211/v4/51/e1/d2/51e1d2ef-12b5-df36-ca1b-3a8a327c874f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "66422e178c689356c4ff71dce38edf3d1317d994e76a54cab66240a8d6aebfd7",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "nte": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6751030003",
+      "trackName": "異環",
+      "appVersion": "1.6.0",
+      "artworkKey": "/image/thumb/Purple211/v4/ed/8d/64/ed8d64d5-69b0-2470-0315-b66af4c9408b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "3a61ba71dda8d1e4a49162a0c98bd52889c0ca9b1dc5bb131e23b6a6663d6ff5",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "silver-palace": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6758292278",
+      "trackName": "白銀之城",
+      "appVersion": "1.0.2",
+      "artworkKey": "/image/thumb/Purple211/v4/ab/53/2d/ab532d4c-7950-9ce0-b6f6-2814953d8805/AppIcon-0-0-1x_U007emarketing-0-4-85-220.png",
+      "sha256": "96cb6e41fd226b28456cb23d3003805f5e471b96aa375073a4d750b7e44e662f",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    },
+    "ananta": {
+      "source": "itunes",
+      "country": "hk",
+      "trackId": "6780335064",
+      "trackName": "無限大",
+      "appVersion": "1.1.4872076",
+      "artworkKey": "/image/thumb/Purple211/v4/85/35/bb/8535bbb8-7d74-240f-bff7-2d4cd09b9c39/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "99bb0c2b1645256389c87067422ba8649f66266839f53d597b54929992eee66c",
+      "width": 256,
+      "height": 256,
+      "updatedAt": "2026-12-30T16:02:03.572Z"
+    }
+  }
+}

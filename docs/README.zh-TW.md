@@ -223,9 +223,11 @@ npm run dev
 | `npm run lint` | `oxlint` | 執行程式碼靜態檢查 |
 | `npm test` | `vitest run` | 執行全部單元測試 |
 | `npm run preview` | `vite preview` | 在本機預覽 `dist/` 建置成果 |
-| `npm run sync` | `node scripts/sync-all.mjs` | 同步兌換碼與 Discord 任務資料集 |
+| `npm run sync` | `node scripts/sync-all.mjs` | 同步兌換碼、Discord 任務與官方 App Store 圖示 |
 | `npm run sync:codes` | `node scripts/sync-codes.mjs` | 僅同步 `public/data/codes.json` |
 | `npm run sync:quests` | `node scripts/sync-quests.mjs` | 僅同步 `public/data/quests.json` |
+| `npm run sync:icons` | `node scripts/sync-icons.mjs` | 透過 Apple App Store Batch Lookup API 自動抓取／更新 12 款官方遊戲 PNG 圖示與 `?v=<hash>`（未變動自動跳過；支援 `--force`） |
+| `npm run sync:icons:dry` | `node scripts/sync-icons.mjs --dry-run` | 預覽官方圖示同步結果（不寫入檔案） |
 | `npm run sync:dry` | `node scripts/sync-all.mjs --dry-run` | 預覽完整同步結果（不寫入檔案） |
 
 ---

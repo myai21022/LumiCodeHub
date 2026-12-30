@@ -202,9 +202,11 @@ npm run dev
 | `npm run lint` | `oxlint` | `oxlint` による静的解析 |
 | `npm test` | `vitest run` | 全ユニットテストを実行 |
 | `npm run preview` | `vite preview` | `dist/` ビルドをローカル確認 |
-| `npm run sync` | `node scripts/sync-all.mjs` | コード＆Discord クエストをまとめて同期 |
+| `npm run sync` | `node scripts/sync-all.mjs` | コード・Discord クエスト・公式 App Store アイコンを一括同期 |
 | `npm run sync:codes` | `node scripts/sync-codes.mjs` | `public/data/codes.json` のみ同期 |
 | `npm run sync:quests` | `node scripts/sync-quests.mjs` | `public/data/quests.json` のみ同期 |
+| `npm run sync:icons` | `node scripts/sync-icons.mjs` | Apple App Store Batch Lookup API から 12 作品の公式 256×256 PNG アイコンと `?v=<hash>` を自動取得・更新（未変更時はスキップ、`--force` 対応） |
+| `npm run sync:icons:dry` | `node scripts/sync-icons.mjs --dry-run` | 書き込みなしで公式アイコン同期をプレビュー |
 | `npm run sync:dry` | `node scripts/sync-all.mjs --dry-run` | 書き込みなしで同期結果をプレビュー |
 
 ---

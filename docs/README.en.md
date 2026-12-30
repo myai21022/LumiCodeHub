@@ -223,9 +223,11 @@ npm run dev
 | `lint` | `oxlint` | Lint source files with `oxlint` |
 | `test` | `vitest run` | Run all Vitest unit tests under `tests/` |
 | `preview` | `vite preview` | Preview the production `dist/` bundle locally |
-| `sync` | `node scripts/sync-all.mjs` | Sync both redemption codes and Discord Quests datasets |
+| `sync` | `node scripts/sync-all.mjs` | Sync redemption codes, Discord Quests, and official App Store icons |
 | `sync:codes` | `node scripts/sync-codes.mjs` | Sync only `public/data/codes.json` |
 | `sync:quests` | `node scripts/sync-quests.mjs` | Sync only `public/data/quests.json` |
+| `sync:icons` | `node scripts/sync-icons.mjs` | Auto-fetch/update all 12 official 256×256 PNG icons & `?v=<hash>` via Apple App Store Batch Lookup API (fast-path skips unchanged; supports `--force`) |
+| `sync:icons:dry` | `node scripts/sync-icons.mjs --dry-run` | Preview official icon sync changes without writing files |
 | `sync:dry` | `node scripts/sync-all.mjs --dry-run` | Preview full sync output without writing files |
 
 ---

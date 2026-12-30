@@ -223,9 +223,11 @@ npm run dev
 | `npm run lint` | `oxlint` | 执行代码静态检查 |
 | `npm test` | `vitest run` | 执行全部单元测试 |
 | `npm run preview` | `vite preview` | 在本地预览 `dist/` 构建产物 |
-| `npm run sync` | `node scripts/sync-all.mjs` | 同步兑换码与 Discord 任务数据集 |
+| `npm run sync` | `node scripts/sync-all.mjs` | 同步兑换码、Discord 任务与官方 App Store 图标 |
 | `npm run sync:codes` | `node scripts/sync-codes.mjs` | 仅同步 `public/data/codes.json` |
 | `npm run sync:quests` | `node scripts/sync-quests.mjs` | 仅同步 `public/data/quests.json` |
+| `npm run sync:icons` | `node scripts/sync-icons.mjs` | 通过 Apple App Store Batch Lookup API 自动抓取／更新 12 款官方游戏 PNG 图标与 `?v=<hash>`（未变动自动跳过；支持 `--force`） |
+| `npm run sync:icons:dry` | `node scripts/sync-icons.mjs --dry-run` | 预览官方图标同步结果（不写入文件） |
 | `npm run sync:dry` | `node scripts/sync-all.mjs --dry-run` | 预览完整同步结果（不写入文件） |
 
 ---

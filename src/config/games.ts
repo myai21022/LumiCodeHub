@@ -1,4 +1,14 @@
 import type { GameId, Locale, RedeemMode } from '../types';
+import ICON_HASHES from './iconHashes.json';
+
+const ICON_HASH_MAP: Partial<Record<GameId, string>> = ICON_HASHES;
+
+function gameIconPath(gameId: GameId): string {
+  const hash = ICON_HASH_MAP[gameId];
+  return hash
+    ? `./assets/images/game-${gameId}.png?v=${hash}`
+    : `./assets/images/game-${gameId}.png`;
+}
 
 export interface GameMeta {
   id: GameId;
@@ -146,7 +156,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: '星声・金髄の波模様・共鳴者補給の交換コード（ゲーム内引き換え）',
       ko: '별의 소리, 빛나는 금빛 파도 및 공명자 보급 코드 (게임 내 교환)',
     },
-    image: './assets/images/game-wuwa.png',
+    image: gameIconPath('wuwa'),
     accentLabel: {
       'yue-HK': '青瓷潮汐',
       'zh-HK': '青瓷潮汐',
@@ -206,7 +216,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: 'ジュエル・高級募集チケット・指揮官CDK交換コード',
       ko: '쥬얼, 고급 모집 티켓 및 지휘관 CDK 리딤코드',
     },
-    image: './assets/images/game-nikke.png',
+    image: gameIconPath('nikke'),
     accentLabel: {
       'yue-HK': '戰術赤紅',
       'zh-HK': '戰術赤紅',
@@ -266,7 +276,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: 'キヴォトス青輝石・クレジット・先生補給クーポン',
       ko: '키보토스 청휘석, 크레딧 및 선생님 쿠폰 코드',
     },
-    image: './assets/images/game-ba.png',
+    image: gameIconPath('ba'),
     accentLabel: {
       'yue-HK': '奇普托斯天藍',
       'zh-HK': '奇普托斯天藍',
@@ -326,7 +336,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: '雨の雫・モノロー・神秘学家補給コード（ゲーム内引き換え）',
       ko: '순수한 빗방울, 모노로그 및 마도학자 보급 코드 (게임 내 교환)',
     },
-    image: './assets/images/game-re1999.png',
+    image: gameIconPath('re1999'),
     accentLabel: {
       'yue-HK': '復古琥珀',
       'zh-HK': '復古琥珀',
@@ -386,7 +396,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: '嵌晶玉・スカウト許可証・タロスII補給コード（ゲーム内引き換え）',
       ko: '오로베릴, 헤드헌팅 허가증 및 탈로스-II 보급 코드 (게임 내 교환)',
     },
-    image: './assets/images/game-endfield.png',
+    image: gameIconPath('endfield'),
     accentLabel: {
       'yue-HK': '工業琥珀黃',
       'zh-HK': '工業琥珀黃',
@@ -446,7 +456,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: 'ダイヤ・啓示の水晶・マーベラス大陸の交換コード',
       ko: '다이아, 계시 수정 및 미라랜드 스타일리스트 리딤코드',
     },
-    image: './assets/images/game-nikki.png',
+    image: gameIconPath('nikki'),
     accentLabel: {
       'yue-HK': '粉晶幻彩',
       'zh-HK': '粉晶幻彩',
@@ -506,7 +516,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: 'ダイヤ・ガチャ券・公式クーポンコード',
       ko: '다이아, 뽑기권 및 공식 쿠폰 코드',
     },
-    image: './assets/images/game-bd2.png',
+    image: gameIconPath('bd2'),
     accentLabel: {
       'yue-HK': '古銅沙金',
       'zh-HK': '古銅沙金',
@@ -566,7 +576,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: 'コーラップスピース・アクセス権限・エルモ号補給コード',
       ko: '붕괴 결정, 지정 방문 허가 및 엘모호 보급 코드',
     },
-    image: './assets/images/game-gfl2.png',
+    image: gameIconPath('gfl2'),
     accentLabel: {
       'yue-HK': '戰術焰橙',
       'zh-HK': '戰術焰橙',
@@ -626,7 +636,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: '星晶・星結カード・プロミリア補給コード（ゲーム内引き換え）',
       ko: '성정, 별매듭 카드 및 프로밀리아 보급 코드 (게임 내 교환)',
     },
-    image: './assets/images/game-azpr.png',
+    image: gameIconPath('azpr'),
     accentLabel: {
       'yue-HK': '星海碧藍',
       'zh-HK': '星海碧藍',
@@ -686,7 +696,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: '環石・擬造ダイス・異象ハンター補給コード（ゲーム内引き換え）',
       ko: '애뉼리스, 모조 주사위 및 이상 헌터 보급 코드 (게임 내 교환)',
     },
-    image: './assets/images/game-nte.png',
+    image: gameIconPath('nte'),
     accentLabel: {
       'yue-HK': '異象霓虹青',
       'zh-HK': '異象霓虹青',
@@ -746,7 +756,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: '反応結晶・模擬の金しおり・探偵物資ギフトコード',
       ko: '반응 결정, 시뮬레이션 금책갈피 및 탐정 물자 코드',
     },
-    image: './assets/images/game-silver-palace.png',
+    image: gameIconPath('silver-palace'),
     accentLabel: {
       'yue-HK': '白銀霧藍',
       'zh-HK': '白銀霧藍',
@@ -806,7 +816,7 @@ export const GAMES: Record<GameId, GameMeta> = {
       ja: '2027年1月15日グローバル配信予定。配信開始後に交換コードを自動追跡します',
       ko: '2027년 1월 15일 글로벌 출시 예정 — 출시 후 리딤코드를 자동 추적합니다',
     },
-    image: './assets/images/game-ananta.png',
+    image: gameIconPath('ananta'),
     accentLabel: {
       'yue-HK': '都市電紫',
       'zh-HK': '都市電紫',

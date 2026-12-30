@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - 'data/manual-*.json'
+      - 'data/icons-manifest.json'
       - 'scripts/**'
 
 permissions:
@@ -43,12 +44,13 @@ jobs:
 
       - name: Commit and push updated data
         run: |
-          if git diff --quiet public/data/codes.json public/data/quests.json; then
-            echo "No changes to public/data/codes.json or quests.json — skipping commit."
+          PATHS="public/data/codes.json public/data/quests.json public/assets/images/ data/icons-manifest.json src/config/iconHashes.json"
+          if git diff --quiet -- $PATHS && [ -z "$(git status --porcelain -- $PATHS)" ]; then
+            echo "No changes to codes, quests, or game icons — skipping commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/codes.json public/data/quests.json
-          git commit -m "chore(data): sync redemption codes and Discord Quests"
+          git add -- $PATHS
+          git commit -m "chore(data): sync codes, Discord Quests, and game icons"
           git push

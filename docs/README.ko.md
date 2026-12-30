@@ -195,9 +195,11 @@ npm run dev
 | `lint` | `oxlint` | `oxlint` 정적 검사 |
 | `test` | `vitest run` | 전체 단위 테스트 실행 |
 | `preview` | `vite preview` | `dist/` 결과물 로컬 미리보기 |
-| `sync` | `node scripts/sync-all.mjs` | 코드와 Discord 퀘스트 동시 동기화 |
+| `sync` | `node scripts/sync-all.mjs` | 코드·Discord 퀘스트·공식 App Store 아이콘 일괄 동기화 |
 | `sync:codes` | `node scripts/sync-codes.mjs` | `public/data/codes.json`만 동기화 |
 | `sync:quests` | `node scripts/sync-quests.mjs` | `public/data/quests.json`만 동기화 |
+| `sync:icons` | `node scripts/sync-icons.mjs` | Apple App Store Batch Lookup API로 12개 게임 공식 256×256 PNG 아이콘과 `?v=<hash>` 자동 수집·갱신 (미변경 시 건너뜀, `--force` 지원) |
+| `sync:icons:dry` | `node scripts/sync-icons.mjs --dry-run` | 파일 저장 없이 아이콘 동기화 미리보기 |
 | `sync:dry` | `node scripts/sync-all.mjs --dry-run` | 파일 저장 없이 동기화 미리보기 |
 
 ---

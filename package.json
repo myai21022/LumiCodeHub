@@ -11,6 +11,8 @@
     "sync": "node scripts/sync-all.mjs",
     "sync:codes": "node scripts/sync-codes.mjs",
     "sync:quests": "node scripts/sync-quests.mjs",
+    "sync:icons": "node scripts/sync-icons.mjs",
+    "sync:icons:dry": "node scripts/sync-icons.mjs --dry-run",
     "sync:dry": "node scripts/sync-all.mjs --dry-run",
     "test": "vitest run"
   },
