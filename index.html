@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="yue-Hant-HK" data-theme="light" data-game="all">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LumiCodeHub — 主流二遊兌換碼與任務收集站</title>
+    <meta
+      name="description"
+      content="一站式收集《鳴潮》、《勝利女神：妮姬》、《蔚藍檔案》、《重返未來：1999》、《明日方舟：終末地》、《無限暖暖》、《棕色塵埃2》、《少女前線2：追放》、《藍色星原：旅謠》、《異環》、《白銀之城》及《無限大》最新官方兌換碼與 Discord 任務。"
+    />
+    <meta property="og:title" content="LumiCodeHub — 主流二遊兌換碼與任務收集站" />
+    <meta
+      property="og:description"
+      content="即時整理 12 款主流二遊最新有效與已失效兌換碼、Discord 任務獎勵，支援一鍵複製與本地進度追蹤。"
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2357cfd1'/%3E%3Cstop offset='100%25' stop-color='%23227e82'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%23102627'/%3E%3Cpath d='M32 9l5.8 17.2L55 32l-17.2 5.8L32 55l-5.8-17.2L9 32l17.2-5.8z' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='32' r='4.2' fill='%23e8fbfb'/%3E%3C/svg%3E"
+    />
+    <link rel="alternate icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      try {
+        var r = document.documentElement;
+        try {
+          var raw = window.localStorage && window.localStorage.getItem('lumicodehub:prefs:v1');
+          if (raw) {
+            var p = JSON.parse(raw);
+            if (p && typeof p === 'object' && (p.theme === 'light' || p.theme === 'dark')) {
+              r.dataset.theme = p.theme;
+            }
+          } else if (
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches
+          ) {
+            r.dataset.theme = 'dark';
+          }
+        } catch (e) {}
+        var n = typeof navigator !== 'undefined' ? navigator : null;
+        var ua = n && n.userAgent ? n.userAgent : '';
+        var plat = n && n.platform ? n.platform : '';
+        var tp =
+          n && typeof n.maxTouchPoints === 'number' && isFinite(n.maxTouchPoints)
+            ? n.maxTouchPoints
+            : 0;
+        var uad =
+          n && n.userAgentData && n.userAgentData.platform
+            ? String(n.userAgentData.platform).trim().toLowerCase()
+            : '';
+        var nonApple = /Android|Windows|CrOS|Linux/i.test(ua);
+        var ap = 'other';
+        if (/visionOS|AppleVision/i.test(ua)) ap = 'visionos';
+        else if (/iPad/i.test(ua) || /iPad/i.test(plat)) ap = 'ipados';
+        else if (
+          (/iPhone|iPod/i.test(ua) || /iPhone|iPod/i.test(plat)) &&
+          !/Windows Phone/i.test(ua)
+        )
+          ap = 'ios';
+        else if (uad === 'ios' && !nonApple)
+          ap = tp > 1 && /mac/i.test(plat) ? 'ipados' : 'ios';
+        else if (
+          (/^Mac/i.test(plat) || /Macintosh|Mac OS X/i.test(ua)) &&
+          !nonApple &&
+          tp > 1
+        )
+          ap = 'ipados';
+        else if (
+          ((uad === 'macos' || /^Mac/i.test(plat)) && !nonApple) ||
+          (/Macintosh|Mac OS X/i.test(ua) && !nonApple && !/like Mac OS X/i.test(ua))
+        )
+          ap = 'macos';
+        var isA = ap !== 'other';
+        var q = null;
+        if (typeof URLSearchParams === 'function' && window.location && window.location.search) {
+          var g = new URLSearchParams(window.location.search).get('glass');
+          if (g !== null) {
+            g = g.trim().toLowerCase();
+            if (g === 'on' || g === '1' || g === 'true') q = 'on';
+            else if (g === 'off' || g === '0' || g === 'false') q = 'off';
+          }
+        }
+        var rt = Boolean(
+          window.matchMedia &&
+            window.matchMedia('(prefers-reduced-transparency: reduce)').matches
+        );
+        var on = q === 'on' ? true : q === 'off' ? false : isA && !rt;
+        r.dataset.appleDevice = isA ? 'true' : 'false';
+        r.dataset.applePlatform = ap;
+        r.dataset.liquidGlass = on ? 'on' : 'off';
+      } catch (e) {}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,433 @@
+{
+  "_comment": "手動補充或覆寫兌換碼規則（最高優先權）。編輯並 push 此檔案會自動觸發 GitHub Actions 重新合併 public/data/codes.json。",
+  "addOrOverride": [
+    {
+      "game": "wuwa",
+      "code": "WUTHERINGGIFT",
+      "status": "active",
+      "permanent": true,
+      "servers": ["ALL"],
+      "rewards": [
+        "Astrite ×50",
+        "Premium Resonance Potion ×2",
+        "Medium Revival Inhaler ×2",
+        "Medium Energy Bag ×2",
+        "Shell Credit ×10,000"
+      ],
+      "note": {
+        "zh": "全伺服器永久新手禮包碼",
+        "yueHK": "全服永久新手禮包碼，記得入驚換咗佢！",
+        "zhHK": "全伺服器永久新手禮包碼",
+        "zhTW": "全伺服器永久新手禮包碼",
+        "zhCN": "全服务器永久新手礼包码",
+        "en": "Permanent launch gift code (all servers)",
+        "ja": "全サーバー対象の恒常ギフトコード",
+        "ko": "전 서버 영구 신규 유저 기프트 코드"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "AZPR1126",
+      "status": "active",
+      "regional": true,
+      "expiresAt": "2027-11-26T14:59:00.000Z",
+      "rewards": [
+        "Star Crystal ×300",
+        "Ordinary Astral Vein Crystal ×30",
+        "Uni ×6,000"
+      ],
+      "note": {
+        "zh": "日本伺服器限定（露米的禮物，截止 2027/11/26 23:59 JST）",
+        "yueHK": "只限日服先用得（截止 2027/11/26 22:59 香港時間，唔好同台港澳服搞撈！）",
+        "zhHK": "僅限日本伺服器（截止 2027/11/26 22:59 UTC+8，與港澳台服不互通）",
+        "zhTW": "僅限日本伺服器（截止 2027/11/26 22:59 UTC+8，與台服不互通）",
+        "zhCN": "仅限日服使用（截止 2027/11/26 22:59 UTC+8，与国服/台服不互通）",
+        "en": "Japan server only (Lumi's launch gift, expires Nov 26, 2027 23:59 JST)",
+        "ja": "日本サーバー限定（リリース記念ギフト・2027/11/26 23:59 JST まで）",
+        "ko": "일본 서버 전용 (출시 기념 선물, 2027/11/26 23:59 JST 마감)"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "AP1126",
+      "status": "active",
+      "regional": true,
+      "servers": ["SAR"],
+      "rewards": [
+        "Star Crystal ×50",
+        "Ordinary Astral Vein Crystal ×5",
+        "Uni ×1,000"
+      ],
+      "note": {
+        "zh": "台港澳伺服器（SAR）開服兌換碼（與日服 AZPR1126 不同）",
+        "yueHK": "台港澳服（SAR）開服碼，唔好同日服 AZPR1126 搞混",
+        "zhHK": "港澳台伺服器（SAR）開服兌換碼（與日服 AZPR1126 不互通）",
+        "zhTW": "台港澳伺服器（SAR）開服兌換碼（與日服 AZPR1126 不互通）",
+        "zhCN": "港澳台服（SAR）开服兑换码（与国服/日服不互通）",
+        "en": "TW/HK/MO (SAR) server launch code (separate from JP AZPR1126)",
+        "ja": "台湾・香港・マカオ（SAR）サーバー限定（日本版の AZPR1126 とは別コード）",
+        "ko": "대만·홍콩·마카오(SAR) 서버 전용 출시 코드"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "APGIFT",
+      "status": "active",
+      "regional": true,
+      "servers": ["SAR"],
+      "rewards": [
+        "Star Crystal ×50",
+        "Ordinary Astral Vein Crystal ×5",
+        "Uni ×1,000"
+      ],
+      "note": {
+        "zh": "台港澳伺服器（SAR）開服禮包碼",
+        "yueHK": "台港澳服（SAR）開服禮包碼",
+        "zhHK": "港澳台伺服器（SAR）開服禮包碼",
+        "zhTW": "台港澳伺服器（SAR）開服禮包碼",
+        "zhCN": "港澳台服（SAR）开服礼包码",
+        "en": "TW/HK/MO (SAR) server launch gift code",
+        "ja": "台湾・香港・マカオ（SAR）サーバー限定コード",
+        "ko": "대만·홍콩·마카오(SAR) 서버 전용 코드"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "APOPEN",
+      "status": "active",
+      "regional": true,
+      "servers": ["SAR"],
+      "rewards": [
+        "Star Crystal ×50",
+        "Ordinary Astral Vein Crystal ×5",
+        "Uni ×1,000"
+      ],
+      "note": {
+        "zh": "台港澳伺服器（SAR）開服禮包碼",
+        "yueHK": "台港澳服（SAR）開服禮包碼",
+        "zhHK": "港澳台伺服器（SAR）開服禮包碼",
+        "zhTW": "台港澳伺服器（SAR）開服禮包碼",
+        "zhCN": "港澳台服（SAR）开服礼包码",
+        "en": "TW/HK/MO (SAR) server launch gift code",
+        "ja": "台湾・香港・マカオ（SAR）サーバー限定コード",
+        "ko": "대만·홍콩·마카오(SAR) 서버 전용 코드"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "GIFT666",
+      "status": "active",
+      "regional": true,
+      "servers": ["SAR"],
+      "rewards": [
+        "Star Crystal ×50",
+        "Ordinary Astral Vein Crystal ×5",
+        "Uni ×1,000"
+      ],
+      "note": {
+        "zh": "台港澳伺服器（SAR）社群福利碼",
+        "yueHK": "台港澳服（SAR）社群福利碼",
+        "zhHK": "港澳台伺服器（SAR）社群福利碼",
+        "zhTW": "台港澳伺服器（SAR）社群福利碼",
+        "zhCN": "港澳台服（SAR）社群福利码",
+        "en": "TW/HK/MO (SAR) server community code",
+        "ja": "台湾・香港・マカオ（SAR）サーバー限定コード",
+        "ko": "대만·홍콩·마카오(SAR) 서버 전용 코드"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "ACE666",
+      "status": "active",
+      "regional": true,
+      "servers": ["SAR"],
+      "rewards": [
+        "Star Crystal ×50",
+        "Ordinary Astral Vein Crystal ×5",
+        "Uni ×1,000"
+      ],
+      "note": {
+        "zh": "台港澳伺服器（SAR）社群福利碼",
+        "yueHK": "台港澳服（SAR）社群福利碼",
+        "zhHK": "港澳台伺服器（SAR）社群福利碼",
+        "zhTW": "台港澳伺服器（SAR）社群福利碼",
+        "zhCN": "港澳台服（SAR）社群福利码",
+        "en": "TW/HK/MO (SAR) server community code",
+        "ja": "台湾・香港・マカオ（SAR）サーバー限定コード",
+        "ko": "대만·홍콩·마카오(SAR) 서버 전용 코드"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "KIBO666",
+      "status": "active",
+      "regional": true,
+      "servers": ["SAR"],
+      "rewards": [
+        "Star Crystal ×50",
+        "Ordinary Astral Vein Crystal ×5",
+        "Uni ×1,000"
+      ],
+      "note": {
+        "zh": "台港澳伺服器（SAR）奇波福利碼",
+        "yueHK": "台港澳服（SAR）奇波福利碼",
+        "zhHK": "港澳台伺服器（SAR）奇波福利碼",
+        "zhTW": "台港澳伺服器（SAR）奇波福利碼",
+        "zhCN": "港澳台服（SAR）奇波福利码",
+        "en": "TW/HK/MO (SAR) server Kibo bonus code",
+        "ja": "台湾・香港・マカオ（SAR）サーバー限定コード",
+        "ko": "대만·홍콩·마카오(SAR) 서버 전용 코드"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "LSXYWEGAME1126",
+      "status": "active",
+      "regional": true,
+      "servers": ["CN"],
+      "expiresAt": "2026-12-31T15:59:00.000Z",
+      "rewards": ["Star Knot Card ×5", "Uni ×8,000"],
+      "note": {
+        "zh": "國服（CN）WeGame 渠道公測碼（截止 2026/12/31）",
+        "yueHK": "國服（CN）WeGame 渠道碼，截止 2026/12/31",
+        "zhHK": "國服（CN）WeGame 渠道兌換碼（截止 2026/12/31）",
+        "zhTW": "陸服（CN）WeGame 渠道兌換碼（截止 2026/12/31）",
+        "zhCN": "国服（CN）WeGame 渠道公测兑换码（截止 2026/12/31）",
+        "en": "CN server WeGame launch code (expires Dec 31, 2026)",
+        "ja": "中国（CN）サーバー WeGame 向けコード（2026/12/31 まで）",
+        "ko": "중국(CN) 서버 WeGame 채널 코드 (2026/12/31 마감)"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "LSXYTAP1126",
+      "status": "active",
+      "regional": true,
+      "servers": ["CN"],
+      "expiresAt": "2026-12-31T15:59:00.000Z",
+      "rewards": ["Star Knot Card ×5", "Uni ×8,000"],
+      "note": {
+        "zh": "國服（CN）TapTap 渠道公測碼（截止 2026/12/31）",
+        "yueHK": "國服（CN）TapTap 渠道碼，截止 2026/12/31",
+        "zhHK": "國服（CN）TapTap 渠道兌換碼（截止 2026/12/31）",
+        "zhTW": "陸服（CN）TapTap 渠道兌換碼（截止 2026/12/31）",
+        "zhCN": "国服（CN）TapTap 渠道公测兑换码（截止 2026/12/31）",
+        "en": "CN server TapTap launch code (expires Dec 31, 2026)",
+        "ja": "中国（CN）サーバー TapTap 向けコード（2026/12/31 まで）",
+        "ko": "중국(CN) 서버 TapTap 채널 코드 (2026/12/31 마감)"
+      }
+    },
+    {
+      "game": "azpr",
+      "code": "LSXYBILIBILI1126",
+      "status": "active",
+      "regional": true,
+      "servers": ["CN"],
+      "expiresAt": "2026-12-31T15:59:00.000Z",
+      "rewards": ["Star Knot Card ×5", "Uni ×8,000"],
+      "note": {
+        "zh": "國服（CN）bilibili 渠道公測碼（截止 2026/12/31）",
+        "yueHK": "國服（CN）B 站渠道碼，截止 2026/12/31",
+        "zhHK": "國服（CN）bilibili 渠道兌換碼（截止 2026/12/31）",
+        "zhTW": "陸服（CN）bilibili 渠道兌換碼（截止 2026/12/31）",
+        "zhCN": "国服（CN）bilibili 渠道公测兑换码（截止 2026/12/31）",
+        "en": "CN server bilibili launch code (expires Dec 31, 2026)",
+        "ja": "中国（CN）サーバー bilibili 向けコード（2026/12/31 まで）",
+        "ko": "중국(CN) 서버 bilibili 채널 코드 (2026/12/31 마감)"
+      }
+    },
+    {
+      "game": "gfl2",
+      "code": "GFL2ANNI",
+      "status": "active",
+      "rewards": [
+        "Collapse Piece ×150",
+        "Sardis Gold ×1,000",
+        "Analysis Blueprint ×3,000"
+      ],
+      "note": {
+        "zh": "週年紀念福利碼（國際服 / Haoplay & Darkwinter）",
+        "yueHK": "週年紀念福利碼，國際服通用記得換",
+        "zhHK": "週年紀念福利碼（Haoplay / Darkwinter）",
+        "zhTW": "週年紀念福利碼（Haoplay / Darkwinter）",
+        "zhCN": "周年纪念福利码（Haoplay / Darkwinter 国际服）",
+        "en": "Anniversary gift code (Haoplay & Darkwinter)",
+        "ja": "周年記念ギフトコード（グローバル版）",
+        "ko": "주년 기념 기프트 코드 (글로벌 서버)"
+      }
+    },
+    {
+      "game": "gfl2",
+      "code": "BBRSTP86ES",
+      "status": "active",
+      "expiresAt": "2026-12-30T14:59:00.000Z",
+      "note": {
+        "zh": "2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）",
+        "yueHK": "2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！",
+        "zhHK": "2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）",
+        "zhTW": "2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）",
+        "zhCN": "2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）",
+        "en": "2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)",
+        "ja": "2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）",
+        "ko": "2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"
+      }
+    },
+    {
+      "game": "gfl2",
+      "code": "T8AKFT8KCY",
+      "status": "active",
+      "expiresAt": "2026-12-30T14:59:00.000Z",
+      "note": {
+        "zh": "2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）",
+        "yueHK": "2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！",
+        "zhHK": "2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）",
+        "zhTW": "2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）",
+        "zhCN": "2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）",
+        "en": "2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)",
+        "ja": "2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）",
+        "ko": "2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"
+      }
+    },
+    {
+      "game": "gfl2",
+      "code": "3FW7K69JXR",
+      "status": "active",
+      "expiresAt": "2026-12-30T14:59:00.000Z",
+      "note": {
+        "zh": "2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）",
+        "yueHK": "2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！",
+        "zhHK": "2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）",
+        "zhTW": "2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）",
+        "zhCN": "2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）",
+        "en": "2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)",
+        "ja": "2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）",
+        "ko": "2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"
+      }
+    },
+    {
+      "game": "gfl2",
+      "code": "BKBJ7WXMD7",
+      "status": "active",
+      "expiresAt": "2026-12-30T14:59:00.000Z",
+      "note": {
+        "zh": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "yueHK": "2 週年倒數禮包碼，2026/12/30 到期手快有！",
+        "zhHK": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "zhTW": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "zhCN": "2 周年倒计时礼包码（截止 2026/12/30）",
+        "en": "2nd Anniversary countdown gift code (expires Dec 30, 2026)",
+        "ja": "2周年カウントダウンギフトコード（2026/12/30 まで）",
+        "ko": "2주년 카운트다운 기프트 코드 (2026/12/30 마감)"
+      }
+    },
+    {
+      "game": "gfl2",
+      "code": "HM3TFENGXU",
+      "status": "active",
+      "expiresAt": "2026-12-30T14:59:00.000Z",
+      "note": {
+        "zh": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "yueHK": "2 週年倒數禮包碼，2026/12/30 到期手快有！",
+        "zhHK": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "zhTW": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "zhCN": "2 周年倒计时礼包码（截止 2026/12/30）",
+        "en": "2nd Anniversary countdown gift code (expires Dec 30, 2026)",
+        "ja": "2周年カウントダウンギフトコード（2026/12/30 まで）",
+        "ko": "2주년 카운트다운 기프트 코드 (2026/12/30 마감)"
+      }
+    },
+    {
+      "game": "gfl2",
+      "code": "ZMQRQK7THD",
+      "status": "active",
+      "expiresAt": "2026-12-30T14:59:00.000Z",
+      "note": {
+        "zh": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "yueHK": "2 週年倒數禮包碼，2026/12/30 到期手快有！",
+        "zhHK": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "zhTW": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "zhCN": "2 周年倒计时礼包码（截止 2026/12/30）",
+        "en": "2nd Anniversary countdown gift code (expires Dec 30, 2026)",
+        "ja": "2周年カウントダウンギフトコード（2026/12/30 まで）",
+        "ko": "2주년 카운트다운 기프트 코드 (2026/12/30 마감)"
+      }
+    },
+    {
+      "game": "gfl2",
+      "code": "3C5WWWNNQ3",
+      "status": "active",
+      "expiresAt": "2026-12-30T14:59:00.000Z",
+      "note": {
+        "zh": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "yueHK": "2 週年倒數禮包碼，2026/12/30 到期手快有！",
+        "zhHK": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "zhTW": "2 週年倒數禮包碼（截止 2026/12/30）",
+        "zhCN": "2 周年倒计时礼包码（截止 2026/12/30）",
+        "en": "2nd Anniversary countdown gift code (expires Dec 30, 2026)",
+        "ja": "2周年カウントダウンギフトコード（2026/12/30 まで）",
+        "ko": "2주년 카운트다운 기프트 코드 (2026/12/30 마감)"
+      }
+    },
+    {
+      "game": "silver-palace",
+      "code": "SHIBUYA",
+      "status": "active",
+      "rewards": [
+        "Ounces ×20,000",
+        "The Science of All Things: Volume III ×2",
+        "Gold Bookmark of Simulation ×2"
+      ],
+      "note": {
+        "zh": "公測期間活動福利碼（官方備援）",
+        "yueHK": "公測活動碼（備援收錄），記得貼去官網換",
+        "zhHK": "公測活動福利碼（備援收錄）",
+        "zhTW": "公測活動福利碼（備援收錄）",
+        "zhCN": "公测活动福利码（备援收录）",
+        "en": "Launch campaign gift code (fallback verified)",
+        "ja": "リリース記念キャンペーンコード（バックアップ収録）",
+        "ko": "출시 기념 이벤트 코드 (백업 수록)"
+      }
+    },
+    {
+      "game": "silver-palace",
+      "code": "SP1214",
+      "status": "active",
+      "rewards": [
+        "Ounces ×20,000",
+        "Science of All Things Vol. III ×2",
+        "Gold Bookmark of Simulation ×2"
+      ]
+    },
+    {
+      "game": "silver-palace",
+      "code": "SP777",
+      "status": "active",
+      "rewards": [
+        "Ounces ×20,000",
+        "Science of All Things Vol. III ×2",
+        "Gold Bookmark of Simulation ×2"
+      ]
+    },
+    {
+      "game": "silver-palace",
+      "code": "SP888",
+      "status": "active",
+      "rewards": [
+        "Ounces ×20,000",
+        "Science of All Things Vol. III ×2",
+        "Gold Bookmark of Simulation ×2"
+      ]
+    },
+    {
+      "game": "silver-palace",
+      "code": "SILVERGIFT",
+      "status": "active",
+      "rewards": [
+        "Ounces ×20,000",
+        "Science of All Things Vol. III ×2",
+        "Gold Bookmark of Simulation ×2"
+      ]
+    }
+  ],
+  "forceExpire": []
+}

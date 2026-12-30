@@ -1,0 +1,54 @@
+name: Sync LumiCodeHub Codes & Quests
+
+on:
+  schedule:
+    # Run every 3 hours (UTC)
+    - cron: '0 */3 * * *'
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths:
+      - 'data/manual-*.json'
+      - 'scripts/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-codes
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Cache HTTP conditional request responses
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: lumicodehub-http-cache-${{ github.run_id }}
+          restore-keys: |
+            lumicodehub-http-cache-
+
+      - name: Run unified data sync
+        run: node scripts/sync-all.mjs
+
+      - name: Commit and push updated data
+        run: |
+          if git diff --quiet public/data/codes.json public/data/quests.json; then
+            echo "No changes to public/data/codes.json or quests.json — skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/codes.json public/data/quests.json
+          git commit -m "chore(data): sync redemption codes and Discord Quests"
+          git push
