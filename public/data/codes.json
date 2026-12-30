@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T05:10:14.394Z",
+  "updatedAt": "2026-12-30T16:08:05.031Z",
   "sourceStatus": {
     "gacha-gg": "ok",
     "prydwen": "partial",
@@ -12,21 +12,21 @@
       "endpoint": "https://www.gacha.gg",
       "okGames": 9,
       "totalGames": 9,
-      "avgLatencyMs": 132
+      "avgLatencyMs": 203
     },
     "prydwen": {
       "status": "partial",
       "endpoint": "https://www.prydwen.gg",
       "okGames": 1,
       "totalGames": 3,
-      "avgLatencyMs": 94
+      "avgLatencyMs": 177
     },
     "wiki-fandom": {
       "status": "partial",
       "endpoint": "https://*.fandom.com/api.php",
       "okGames": 2,
       "totalGames": 3,
-      "avgLatencyMs": 217,
+      "avgLatencyMs": 216,
       "enrichedCount": 107
     },
     "manual": {
@@ -417,14 +417,14 @@
       {"code":"50THANKSC107","status":"expired","rewards":["Dias ×1,000"],"sources":["gacha-gg"],"firstSeenAt":"1970-01-01T00:00:00.000Z"}
     ],
     "gfl2": [
-      {"code":"3C5WWWNNQ3","status":"active","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年倒數禮包碼（截止 2026/12/30）","yueHK":"2 週年倒數禮包碼，2026/12/30 到期手快有！","zhHK":"2 週年倒數禮包碼（截止 2026/12/30）","zhTW":"2 週年倒數禮包碼（截止 2026/12/30）","zhCN":"2 周年倒计时礼包码（截止 2026/12/30）","en":"2nd Anniversary countdown gift code (expires Dec 30, 2026)","ja":"2周年カウントダウンギフトコード（2026/12/30 まで）","ko":"2주년 카운트다운 기프트 코드 (2026/12/30 마감)"}},
-      {"code":"3FW7K69JXR","status":"active","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）","yueHK":"2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！","zhHK":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhTW":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhCN":"2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）","en":"2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)","ja":"2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）","ko":"2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"}},
-      {"code":"BBRSTP86ES","status":"active","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）","yueHK":"2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！","zhHK":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhTW":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhCN":"2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）","en":"2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)","ja":"2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）","ko":"2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"}},
-      {"code":"BKBJ7WXMD7","status":"active","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年倒數禮包碼（截止 2026/12/30）","yueHK":"2 週年倒數禮包碼，2026/12/30 到期手快有！","zhHK":"2 週年倒數禮包碼（截止 2026/12/30）","zhTW":"2 週年倒數禮包碼（截止 2026/12/30）","zhCN":"2 周年倒计时礼包码（截止 2026/12/30）","en":"2nd Anniversary countdown gift code (expires Dec 30, 2026)","ja":"2周年カウントダウンギフトコード（2026/12/30 まで）","ko":"2주년 카운트다운 기프트 코드 (2026/12/30 마감)"}},
-      {"code":"HM3TFENGXU","status":"active","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年倒數禮包碼（截止 2026/12/30）","yueHK":"2 週年倒數禮包碼，2026/12/30 到期手快有！","zhHK":"2 週年倒數禮包碼（截止 2026/12/30）","zhTW":"2 週年倒數禮包碼（截止 2026/12/30）","zhCN":"2 周年倒计时礼包码（截止 2026/12/30）","en":"2nd Anniversary countdown gift code (expires Dec 30, 2026)","ja":"2周年カウントダウンギフトコード（2026/12/30 まで）","ko":"2주년 카운트다운 기프트 코드 (2026/12/30 마감)"}},
-      {"code":"T8AKFT8KCY","status":"active","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）","yueHK":"2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！","zhHK":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhTW":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhCN":"2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）","en":"2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)","ja":"2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）","ko":"2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"}},
-      {"code":"ZMQRQK7THD","status":"active","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年倒數禮包碼（截止 2026/12/30）","yueHK":"2 週年倒數禮包碼，2026/12/30 到期手快有！","zhHK":"2 週年倒數禮包碼（截止 2026/12/30）","zhTW":"2 週年倒數禮包碼（截止 2026/12/30）","zhCN":"2 周年倒计时礼包码（截止 2026/12/30）","en":"2nd Anniversary countdown gift code (expires Dec 30, 2026)","ja":"2周年カウントダウンギフトコード（2026/12/30 まで）","ko":"2주년 카운트다운 기프트 코드 (2026/12/30 마감)"}},
-      {"code":"GFL2ANNI","status":"active","rewards":["Collapse Piece ×150","Sardis Gold ×1,000","Analysis Blueprint ×3,000"],"sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","note":{"zh":"週年紀念福利碼（國際服 / Haoplay & Darkwinter）","yueHK":"週年紀念福利碼，國際服通用記得換","zhHK":"週年紀念福利碼（Haoplay / Darkwinter）","zhTW":"週年紀念福利碼（Haoplay / Darkwinter）","zhCN":"周年纪念福利码（Haoplay / Darkwinter 国际服）","en":"Anniversary gift code (Haoplay & Darkwinter)","ja":"周年記念ギフトコード（グローバル版）","ko":"주년 기념 기프트 코드 (글로벌 서버)"}}
+      {"code":"GFL2ANNI","status":"active","rewards":["Collapse Piece ×150","Sardis Gold ×1,000","Analysis Blueprint ×3,000"],"sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","note":{"zh":"週年紀念福利碼（國際服 / Haoplay & Darkwinter）","yueHK":"週年紀念福利碼，國際服通用記得換","zhHK":"週年紀念福利碼（Haoplay / Darkwinter）","zhTW":"週年紀念福利碼（Haoplay / Darkwinter）","zhCN":"周年纪念福利码（Haoplay / Darkwinter 国际服）","en":"Anniversary gift code (Haoplay & Darkwinter)","ja":"周年記念ギフトコード（グローバル版）","ko":"주년 기념 기프트 코드 (글로벌 서버)"}},
+      {"code":"3C5WWWNNQ3","status":"expired","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","expiredAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年倒數禮包碼（截止 2026/12/30）","yueHK":"2 週年倒數禮包碼，2026/12/30 到期手快有！","zhHK":"2 週年倒數禮包碼（截止 2026/12/30）","zhTW":"2 週年倒數禮包碼（截止 2026/12/30）","zhCN":"2 周年倒计时礼包码（截止 2026/12/30）","en":"2nd Anniversary countdown gift code (expires Dec 30, 2026)","ja":"2周年カウントダウンギフトコード（2026/12/30 まで）","ko":"2주년 카운트다운 기프트 코드 (2026/12/30 마감)"}},
+      {"code":"3FW7K69JXR","status":"expired","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","expiredAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）","yueHK":"2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！","zhHK":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhTW":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhCN":"2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）","en":"2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)","ja":"2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）","ko":"2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"}},
+      {"code":"BBRSTP86ES","status":"expired","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","expiredAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）","yueHK":"2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！","zhHK":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhTW":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhCN":"2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）","en":"2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)","ja":"2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）","ko":"2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"}},
+      {"code":"BKBJ7WXMD7","status":"expired","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","expiredAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年倒數禮包碼（截止 2026/12/30）","yueHK":"2 週年倒數禮包碼，2026/12/30 到期手快有！","zhHK":"2 週年倒數禮包碼（截止 2026/12/30）","zhTW":"2 週年倒數禮包碼（截止 2026/12/30）","zhCN":"2 周年倒计时礼包码（截止 2026/12/30）","en":"2nd Anniversary countdown gift code (expires Dec 30, 2026)","ja":"2周年カウントダウンギフトコード（2026/12/30 まで）","ko":"2주년 카운트다운 기프트 코드 (2026/12/30 마감)"}},
+      {"code":"HM3TFENGXU","status":"expired","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","expiredAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年倒數禮包碼（截止 2026/12/30）","yueHK":"2 週年倒數禮包碼，2026/12/30 到期手快有！","zhHK":"2 週年倒數禮包碼（截止 2026/12/30）","zhTW":"2 週年倒數禮包碼（截止 2026/12/30）","zhCN":"2 周年倒计时礼包码（截止 2026/12/30）","en":"2nd Anniversary countdown gift code (expires Dec 30, 2026)","ja":"2周年カウントダウンギフトコード（2026/12/30 まで）","ko":"2주년 카운트다운 기프트 코드 (2026/12/30 마감)"}},
+      {"code":"T8AKFT8KCY","status":"expired","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","expiredAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年直播兌換碼之一（三組合計 400 坍塌晶條，截止 2026/12/30）","yueHK":"2 週年三組碼之一（夾埋送 400 晶條），2026/12/30 截止！","zhHK":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhTW":"2 週年直播兌換碼之一（三組共 400 坍塌晶條，截止 2026/12/30）","zhCN":"2 周年直播兑换码之一（三组共 400 坍塌晶条，截止 2026/12/30）","en":"2nd Anniversary 3-code set (combined 400 Collapse Pieces + mats; expires Dec 30, 2026)","ja":"2周年記念3コードセット（合計400崩壊晶条・2026/12/30 まで）","ko":"2주년 3종 코드 세트 (합계 400 붕괴 결정, 2026/12/30 마감)"}},
+      {"code":"ZMQRQK7THD","status":"expired","sources":["manual"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-30T14:59:00.000Z","expiredAt":"2026-12-30T14:59:00.000Z","note":{"zh":"2 週年倒數禮包碼（截止 2026/12/30）","yueHK":"2 週年倒數禮包碼，2026/12/30 到期手快有！","zhHK":"2 週年倒數禮包碼（截止 2026/12/30）","zhTW":"2 週年倒數禮包碼（截止 2026/12/30）","zhCN":"2 周年倒计时礼包码（截止 2026/12/30）","en":"2nd Anniversary countdown gift code (expires Dec 30, 2026)","ja":"2周年カウントダウンギフトコード（2026/12/30 まで）","ko":"2주년 카운트다운 기프트 코드 (2026/12/30 마감)"}}
     ],
     "azpr": [
       {"code":"LSXYBILIBILI1126","status":"active","rewards":["Star Knot Card ×5","Uni ×8,000"],"sources":["manual"],"regional":true,"servers":["CN"],"firstSeenAt":"2026-12-30T05:10:14.394Z","expiresAt":"2026-12-31T15:59:00.000Z","note":{"zh":"國服（CN）bilibili 渠道公測碼（截止 2026/12/31）","yueHK":"國服（CN）B 站渠道碼，截止 2026/12/31","zhHK":"國服（CN）bilibili 渠道兌換碼（截止 2026/12/31）","zhTW":"陸服（CN）bilibili 渠道兌換碼（截止 2026/12/31）","zhCN":"国服（CN）bilibili 渠道公测兑换码（截止 2026/12/31）","en":"CN server bilibili launch code (expires Dec 31, 2026)","ja":"中国（CN）サーバー bilibili 向けコード（2026/12/31 まで）","ko":"중국(CN) 서버 bilibili 채널 코드 (2026/12/31 마감)"}},
