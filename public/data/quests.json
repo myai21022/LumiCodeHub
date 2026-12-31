@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T05:08:55.864Z",
+  "updatedAt": "2026-12-31T05:17:58.178Z",
   "sourceStatus": {
     "discordquest": "ok",
     "aamiaa": "ok"
@@ -9,16 +9,16 @@
     "discordquest": {
       "status": "ok",
       "endpoint": "https://api.discordquest.com/api/quests",
-      "totalCatalogCount": 1446,
+      "totalCatalogCount": 1447,
       "matchedCount": 42,
-      "latencyMs": 364
+      "latencyMs": 385
     },
     "aamiaa": {
       "status": "ok",
       "endpoint": "https://raw.githubusercontent.com/aamiaa/discord-api-diff/refs/heads/main/quests.json",
-      "totalCatalogCount": 1446,
+      "totalCatalogCount": 1447,
       "matchedCount": 42,
-      "latencyMs": 183
+      "latencyMs": 276
     },
     "manual": {
       "overrideCount": 0,
@@ -26,11 +26,11 @@
     }
   },
   "quests": [
-    {"id":"1582590341968822314","gameId":"endfield","title":"Get Mimino For Free","gameTitle":"Arknights: Endfield","publisher":"GRYPHLINE","status":"active","startsAt":"2026-12-17T04:00:00.000Z","expiresAt":"2026-12-31T04:00:00.000Z","rewardsExpireAt":"2027-01-30T04:00:00.000Z","discordUrl":"https://discord.com/quests/1582590341968822314","ctaUrl":"https://akendfield.gryphline.com/d27t/V1D7DPQ2","heroImageUrl":"https://cdn.discordapp.com/quests/1582590341968822314/1582602758756765706.jpg","tasks":[{"type":"PLAY_ON_DESKTOP","targetSeconds":900},{"type":"PLAY_ON_PLAYSTATION","targetSeconds":900}],"rewards":[{"kind":"orbs","name":"700 Orbs","orbQuantity":700,"premiumOrbQuantity":840,"expiresAt":"2027-01-30T04:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},
     {"id":"1560148026796933240","gameId":"silver-palace","title":"Be the Detective","gameTitle":"Silver Palace","publisher":"Elementa","status":"active","startsAt":"2026-12-14T05:00:00.000Z","expiresAt":"2027-01-01T01:00:00.000Z","rewardsExpireAt":"2027-01-31T01:00:00.000Z","discordUrl":"https://discord.com/quests/1560148026796933240","ctaUrl":"https://silverpalace.onelink.me/2G4v/bg116iiz","heroImageUrl":"https://cdn.discordapp.com/quests/1560148026796933240/1577196248903979061.jpg","tasks":[{"type":"PLAY_ON_DESKTOP","targetSeconds":900}],"rewards":[{"kind":"orbs","name":"700 Orbs","orbQuantity":700,"premiumOrbQuantity":840,"expiresAt":"2027-01-31T01:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},
     {"id":"1560151142497779802","gameId":"silver-palace","title":"Silver Palace Now Available","gameTitle":"Silver Palace","publisher":"Elementa","status":"active","startsAt":"2026-12-14T05:00:00.000Z","expiresAt":"2027-01-01T01:00:00.000Z","rewardsExpireAt":"2027-01-31T01:00:00.000Z","discordUrl":"https://discord.com/quests/1560151142497779802","ctaUrl":"https://silverpalace.onelink.me/2G4v/n3q2x3hb","heroImageUrl":"https://cdn.discordapp.com/quests/1560151142497779802/1577249828050698251.jpg","tasks":[{"type":"WATCH_VIDEO","targetSeconds":70},{"type":"WATCH_VIDEO_ON_MOBILE","targetSeconds":70}],"rewards":[{"kind":"collectible","name":"A Story Truly Yours Avatar Decoration","assetUrl":"https://cdn.discordapp.com/quests/1560151142497779802/1580444961709760652.mp4","isVideoAsset":true,"expiresAt":"2027-03-01T01:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},
     {"id":"1582243620306690138","gameId":"wuwa","title":"Embers of Everbright","gameTitle":"Wuthering Waves","publisher":"Kuro Games","status":"active","startsAt":"2026-12-22T03:00:00.000Z","expiresAt":"2027-01-01T01:00:00.000Z","rewardsExpireAt":"2027-01-31T01:00:00.000Z","discordUrl":"https://discord.com/quests/1582243620306690138","ctaUrl":"https://wutheringwaves.onelink.me/jkoc/cqukcd7n","heroImageUrl":"https://cdn.discordapp.com/quests/1582243620306690138/1583312803500916746.jpg","tasks":[{"type":"PLAY_ON_DESKTOP","targetSeconds":900},{"type":"PLAY_ON_XBOX","targetSeconds":900},{"type":"PLAY_ON_PLAYSTATION","targetSeconds":900}],"rewards":[{"kind":"orbs","name":"700 Orbs","orbQuantity":700,"premiumOrbQuantity":840,"expiresAt":"2027-01-31T01:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},
     {"id":"1582246558433542254","gameId":"wuwa","title":"Wuthering Waves Trailer","gameTitle":"Wuthering Waves","publisher":"Kuro Games","status":"active","startsAt":"2026-12-22T03:00:00.000Z","expiresAt":"2027-01-01T01:00:00.000Z","rewardsExpireAt":"2027-01-31T01:00:00.000Z","discordUrl":"https://discord.com/quests/1582246558433542254","ctaUrl":"https://wutheringwaves.onelink.me/jkoc/cqukcd7n","heroImageUrl":"https://cdn.discordapp.com/quests/1582246558433542254/1583313081361105026.jpg","tasks":[{"type":"WATCH_VIDEO","targetSeconds":34},{"type":"WATCH_VIDEO_ON_MOBILE","targetSeconds":34}],"rewards":[{"kind":"orbs","name":"200 Orbs","orbQuantity":200,"premiumOrbQuantity":240,"expiresAt":"2027-01-31T01:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},
+    {"id":"1582590341968822314","gameId":"endfield","title":"Get Mimino For Free","gameTitle":"Arknights: Endfield","publisher":"GRYPHLINE","status":"expired","startsAt":"2026-12-17T04:00:00.000Z","expiresAt":"2026-12-31T04:00:00.000Z","rewardsExpireAt":"2027-01-30T04:00:00.000Z","discordUrl":"https://discord.com/quests/1582590341968822314","ctaUrl":"https://akendfield.gryphline.com/d27t/V1D7DPQ2","heroImageUrl":"https://cdn.discordapp.com/quests/1582590341968822314/1582602758756765706.jpg","tasks":[{"type":"PLAY_ON_DESKTOP","targetSeconds":900},{"type":"PLAY_ON_PLAYSTATION","targetSeconds":900}],"rewards":[{"kind":"orbs","name":"700 Orbs","orbQuantity":700,"premiumOrbQuantity":840,"expiresAt":"2027-01-30T04:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},
     {"id":"1573283495755645048","gameId":"endfield","title":"RE-Factor: Gilberta","gameTitle":"Arknights: Endfield","publisher":"GRYPHLINE","status":"expired","startsAt":"2026-11-25T04:00:00.000Z","expiresAt":"2026-12-08T04:00:00.000Z","rewardsExpireAt":"2027-01-07T04:00:00.000Z","discordUrl":"https://discord.com/quests/1573283495755645048","ctaUrl":"https://akendfield.gryphline.com/d27t/V1D7DPQ1","heroImageUrl":"https://cdn.discordapp.com/quests/1573283495755645048/1577006392622059540.jpg","tasks":[{"type":"PLAY_ON_DESKTOP","targetSeconds":900},{"type":"PLAY_ON_PLAYSTATION","targetSeconds":900}],"rewards":[{"kind":"orbs","name":"700 Orbs","orbQuantity":700,"premiumOrbQuantity":840,"expiresAt":"2027-01-07T04:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},
     {"id":"1569637063341379687","gameId":"endfield","title":"New Operator: Argent Flow","gameTitle":"Arknights: Endfield","publisher":"GRYPHLINE","status":"expired","startsAt":"2026-11-13T04:00:00.000Z","expiresAt":"2026-11-25T04:00:00.000Z","rewardsExpireAt":"2026-12-25T04:00:00.000Z","discordUrl":"https://discord.com/quests/1569637063341379687","ctaUrl":"https://akendfield.gryphline.com/d27t/V1D6DPQ","heroImageUrl":"https://cdn.discordapp.com/quests/1569637063341379687/1569643143224107038.jpg","tasks":[{"type":"PLAY_ON_DESKTOP","targetSeconds":900},{"type":"PLAY_ON_PLAYSTATION","targetSeconds":900}],"rewards":[{"kind":"orbs","name":"700 Orbs","orbQuantity":700,"premiumOrbQuantity":840,"expiresAt":"2026-12-25T04:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},
     {"id":"1565598409891651604","gameId":"endfield","title":"ENDFIELD IS NOW ON STEAM","gameTitle":"Arknights: Endfield","publisher":"GRYPHLINE","status":"expired","startsAt":"2026-10-31T04:00:00.000Z","expiresAt":"2026-11-12T04:00:00.000Z","rewardsExpireAt":"2026-12-12T04:00:00.000Z","discordUrl":"https://discord.com/quests/1565598409891651604","ctaUrl":"https://akendfield.gryphline.com/d27t/V1D6DVQSTEAM","heroImageUrl":"https://cdn.discordapp.com/quests/1565598409891651604/1565729880216440983.jpg","tasks":[{"type":"WATCH_VIDEO","targetSeconds":29},{"type":"WATCH_VIDEO_ON_MOBILE","targetSeconds":29}],"rewards":[{"kind":"orbs","name":"200 Orbs","orbQuantity":200,"premiumOrbQuantity":240,"expiresAt":"2026-12-12T04:00:00.000Z"}],"sources":["aamiaa","discordquest"],"firstSeenAt":"2026-12-30T05:08:55.864Z"},

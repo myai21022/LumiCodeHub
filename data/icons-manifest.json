@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T16:02:03.572Z",
+  "updatedAt": "2026-12-31T05:17:58.179Z",
   "games": {
     "wuwa": {
       "source": "itunes",
@@ -19,12 +19,12 @@
       "country": "hk",
       "trackId": "1630883882",
       "trackName": "勝利女神：妮姬",
-      "appVersion": "154.8(6)",
-      "artworkKey": "/image/thumb/Purple221/v4/29/7d/57/297d57e1-87e0-5215-1231-ee5fecb427ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
-      "sha256": "789d4f22c9293586d486674463a1c09a13c7bf6dea78ef6e1ba24e74201eb62c",
+      "appVersion": "155.6(11)",
+      "artworkKey": "/image/thumb/Purple221/v4/a0/11/f6/a011f6f9-5212-0b2a-440b-b65da1821ad5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "ee78427e971e049c11c218e11e0898b068d90f6c5fa54236ccbf78f094007a6a",
       "width": 256,
       "height": 256,
-      "updatedAt": "2026-12-30T16:02:03.572Z"
+      "updatedAt": "2026-12-31T05:17:58.179Z"
     },
     "ba": {
       "source": "itunes",
@@ -79,12 +79,12 @@
       "country": "hk",
       "trackId": "6450099588",
       "trackName": "棕色塵埃2- 冒汗心跳的RPG",
-      "appVersion": "2.41.13",
-      "artworkKey": "/image/thumb/Purple211/v4/1f/50/dc/1f50dc12-47f3-f3f2-3aa0-13acfcbc0d95/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
-      "sha256": "df01f844c70686dac15e5a74d89944e7ee9774efb6a373163dc160da15a7803a",
+      "appVersion": "2.42.10",
+      "artworkKey": "/image/thumb/Purple211/v4/61/52/f0/6152f01f-782e-b1ca-a6ea-2194c3716588/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png",
+      "sha256": "329795988768074ba6e2c65d9c09a14650d308cfcf54e87985bcb0613c0a620d",
       "width": 256,
       "height": 256,
-      "updatedAt": "2026-12-30T16:02:03.572Z"
+      "updatedAt": "2026-12-31T05:17:58.179Z"
     },
     "gfl2": {
       "source": "itunes",
